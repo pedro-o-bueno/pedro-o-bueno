@@ -14,6 +14,19 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - name: Atualiza os numeros do ano
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          pip install --quiet fonttools==4.69.1
+          mkdir -p gen/fonts dist
+          for f in ofl/anton/Anton-Regular.ttf ofl/alfaslabone/AlfaSlabOne-Regular.ttf apache/specialelite/SpecialElite-Regular.ttf ofl/archivoblack/ArchivoBlack-Regular.ttf; do
+            curl -sSfL -o "gen/fonts/${f##*/}" "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/$f"
+          done
+          python3 gen/src/stats.py
+          python3 gen/src/build.py dist
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}

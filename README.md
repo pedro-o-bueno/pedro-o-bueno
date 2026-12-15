@@ -4,7 +4,7 @@
 
 <img width="100%" src="assets/calling-card.svg" alt="Calling card: aos bugs de coração podre, esta noite eu vou roubar cada um. Raven, Phantom Dev" />
 
-<img width="100%" src="assets/status.svg" alt="Skills e números de 2026: 968 contribuições, incluindo privadas" />
+<img width="100%" src="https://raw.githubusercontent.com/pedro-o-bueno/pedro-o-bueno/output/status.svg" alt="Skills e números do ano no GitHub" />
 
 <img width="100%" src="https://raw.githubusercontent.com/pedro-o-bueno/pedro-o-bueno/output/github-contribution-grid-snake.svg" alt="Cobra comendo o gráfico de contribuições" />
 
