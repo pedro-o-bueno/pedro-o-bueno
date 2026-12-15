@@ -8,6 +8,6 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/pedro-o-bueno/pedro-o-bueno/output/github-contribution-grid-snake.svg" alt="Cobra comendo o gráfico de contribuições" />
 
-<img width="100%" src="assets/footer.svg" alt="Take your time. Persona, Magic, Brasil" />
+<img width="100%" src="assets/footer.svg" alt="Take your heart. Persona, Magic, Brasil" />
 
 </div>

@@ -239,10 +239,10 @@ def footer():
     b = [f'<rect width="{W}" height="{h}" fill="{BLACK}"/>']
     b.append(f'<g class="spin">{star(600, 125, 760, 190, 18, RED, 8)}</g>')
     b.append(star(600, 125, 430, 130, 16, BLACK, 3, 'transform="translate(600 125) scale(1 .42) translate(-600 -125)"'))
-    b.append(ransom("TAKE YOUR TIME", 600, 100, 74, 33))
+    b.append(ransom("TAKE YOUR HEART", 600, 100, 74, 33))
     b.append(skew_bar(340, 176, 500, 44, WHITE))
     b.append(ANTON.text("PERSONA  •  MAGIC  •  BRASIL", 600, 208, 26, BLACK, "middle", 3))
-    save("footer.svg", h, "".join(b), "Take your time. Persona, Magic, Brasil")
+    save("footer.svg", h, "".join(b), "Take your heart. Persona, Magic, Brasil")
 
 
 if __name__ == "__main__":
